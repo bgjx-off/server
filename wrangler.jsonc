@@ -1,0 +1,10 @@
+{
+  "name": "flowx-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-06-01",
+  "durable_objects": {
+    "bindings": [{ "name": "BRIDGE", "class_name": "FlowXBridge" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["FlowXBridge"] }],
+  "observability": { "enabled": true }
+}
